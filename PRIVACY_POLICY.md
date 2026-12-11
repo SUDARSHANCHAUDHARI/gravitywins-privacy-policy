@@ -21,13 +21,13 @@ GravityWins is a health and fitness tracking app for Android. Your health and fi
 | Health and fitness activity data | Core tracking functionality | Room database on your device |
 | App settings and preferences | Personalisation | DataStore on your device |
 
-No data is transmitted to Sudarshan Tech Labs or any third-party server.
+This data is never transmitted to Sudarshan Tech Labs or any third-party server. The only data that leaves your device is a crash report, described under Data Sharing.
 
 ---
 
 ## How We Use Your Data
 
-All data is used solely to provide the in-app tracking experience. No data is shared, analysed externally, or used for advertising.
+All data is used solely to provide the in-app tracking experience. Your tracking data is not shared, analysed externally, or used for advertising. Crash reports are used only to find and fix bugs.
 
 ---
 
